@@ -1,0 +1,18 @@
+#!/bin/sh
+
+cd /virtual/hotel/public_html/www.hotelnow.jp/master/
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/master/resclenbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/master/resentyoselbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/master/resentyoautocanbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/master/resentyo0autocanbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/master/resentyo1autocanbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/master/resentyoonenextselbat.php
+
+exit
+

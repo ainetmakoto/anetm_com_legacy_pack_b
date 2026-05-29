@@ -1,0 +1,189 @@
+@charset "Shift_JIS";
+
+/*--------------------------------------------------------
+  フルCSSスマートフォンテンプレート部品設定
+--------------------------------------------------------*/
+/*--------------------------------------------------------
+  ユーザー設定スタイル
+--------------------------------------------------------*/
+
+/* マージン */
+.hpb-layoutset-02 #hpb-main .hpb-parts-smt-cnt-style, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-hl-style, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-hl-bg-style, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-cbox-style, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-sbox-style, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-lbox-style
+{
+    margin: 0 15px !important;
+}
+.hpb-layoutset-02 #hpb-main .hpb-parts-smt-lbtn-01, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-lbtn-02, .hpb-layoutset-02 #hpb-main .hpb-parts-smt-lbtn-03
+{
+    margin: 5px 15px !important;
+}
+
+/* レイアウトコンテナ　2種類
+================================================== */
+.hpb-parts-smt-cnt-02
+{
+    color: #000000;
+    border-color: #848095 !important;
+}
+
+/* 見出し　7種類
+================================================== */
+
+.hpb-parts-smt-hl-style, .hpb-parts-smt-hl-bg-style
+{
+    color: #221815;
+    padding: 12px 5px !important;
+    border-color: #848095 !important;
+}
+
+.hpb-parts-smt-hl-02 
+{
+    padding-bottom: 6px !important;
+    margin-bottom: 6px !important;
+}
+
+.hpb-parts-smt-hl-style
+{
+    background-color: transparent !important;
+}
+
+.hpb-parts-smt-hl-bg-style
+{
+    background-color: rgba(196,203,167,0.7) !important;
+}
+
+/* 文書枠　5種類
+================================================== */
+.hpb-parts-smt-cbox-style
+{
+    color: #000000;
+    padding: 10px;
+    font-size: 12px !important;
+    border-color: #848095 !important;
+}
+
+/* リスト枠　4種類（2×2種類　見出しアリ・ナシ）
+================================================== */
+.hpb-parts-smt-sbox-style
+{
+    color: #000000;
+    font-size: 12px !important;
+    border-color: #848095 !important;
+}
+
+.hpb-parts-smt-sbox-style h3, .hpb-parts-smt-sbox-style ul, .hpb-parts-smt-sbox-style li
+{
+    border-color: #848095 !important;
+}
+
+.hpb-parts-smt-sbox-style h3
+{
+    background-color: rgba(196,203,167,0.7);
+    background-image: none !important;
+    padding: 3px 0px !important;
+    color: #221815 !important;
+    font-size: 15px !important;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.hpb-parts-smt-sbox-style ul
+{
+    list-style: none;
+    margin: 0;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+}
+
+.hpb-parts-smt-sbox-style li
+{
+    background-image: none !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    line-height: 1;
+}
+
+/* リンクリスト　2種類（2×6種類　枠角・枠丸／見出しアリ・ナシ／画像アリ・ナシ）
+================================================== */
+.hpb-parts-smt-lbox-style, .hpb-parts-smt-lbox-pc-style
+{
+    font-size: 12px !important;
+    color: #000000 !important;
+    border-color: #848095 !important;
+}
+
+.hpb-parts-smt-lbox-style h3, .hpb-parts-smt-lbox-style ul, .hpb-parts-smt-lbox-style li
+{
+    border-color: #848095 !important;
+}
+
+.hpb-parts-smt-lbox-style ul li a span.en
+{
+    display: none;
+}
+
+.hpb-parts-smt-lbox-style h3
+{
+    background-color: rgba(196,203,167,0.7);
+    background-image: none !important;
+    padding: 3px 0px !important;
+    color: #221815 !important;
+    font-size: 15px !important;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.hpb-parts-smt-lbox-style ul
+{
+    list-style: none;
+    margin: 0;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+}
+
+.hpb-parts-smt-lbox-style li
+{
+    background-image: none !important;
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    line-height: 1;
+}
+
+.hpb-parts-smt-lbox-style li a img
+{
+    display: inline !important;
+    padding: 0px 5px 0px 0px !important;
+}
+
+/* リンクボタン　9種類
+================================================== */
+.hpb-parts-smt-lbtn-04, .hpb-parts-smt-lbtn-05, .hpb-parts-smt-lbtn-06
+{
+    padding-left: 0px !important;
+    margin-left: 0px !important;
+}
+
+.hpb-parts-smt-lbtn-07, .hpb-parts-smt-lbtn-08, .hpb-parts-smt-lbtn-09
+{
+    padding-right: 0px !important;
+    margin-right: 0px !important;
+}
+
+.hpb-parts-smt-lbtn-style a
+{
+    border-color: #848095 !important;
+}
+
+/* リンクカラー　2種類
+================================================== */
+.hpb-parts-smt-lbox-style a, .hpb-parts-smt-lbtn-style a
+{
+    color: #000000 !important;
+    text-decoration: none !important;
+}
+

@@ -1,0 +1,133 @@
+<?PHP
+//echo "username=".$username."<br>\n";
+//echo "password=".$password."<br>\n";
+require_once "centerlogin.php";
+
+//require_once(LB_SQLPATH."/".LB_RDB_Database."/phsql/SQLSPS1011.php");
+require_once(LB_SQLPATH."/$PC_strRDB_Database/phsql/SQLSPS2011.php");
+
+//パッケージ切り分け20190622
+require_once(LB_SQLPATH."/$PC_strRDB_Database/phsql/SQLSPS2010.php");
+//パッケージ切り分け20190622
+
+$PistrLOGIN_ID=$auth->getUsername();
+//SQL_CHK_SPS1011_LOGIN_IDPASS($PiobjRDB_Database);
+$PistrKENSAK = "loginid='$PistrLOGIN_ID'";
+$PistrKENSAK .= " and sts='10'";
+//echo "PistrLOGIN_ID=".$PistrLOGIN_ID."<br>\n";
+SQL_CHK_SPS2011_ALLKENSAK($PiobjRDB_Database);
+if ($intRet == 0){
+//echo "intRet=".$intRet."<br>\n";
+}else{
+	$ref = mysql_fetch_array($sth);
+       	$OPNAMESEI = $ref['opnamesei'];
+       	$OPNAMEMEI = $ref['opnamemei'];
+       	$CENTEROP_KHN_ID = $ref['centerop_khn_id'];
+       	$CENTER_KHN_ID = $ref['center_khn_id'];
+       	$XNkyymd = $ref['nkyymd'];
+       	$XNkytim = $ref['nkytim'];
+
+	$_SESSION['CENTER_KHN_ID'] = $CENTER_KHN_ID;
+	$_SESSION['CENTEROP_KHN_ID'] = $CENTEROP_KHN_ID;
+
+	$admin_name = $OPNAMESEI." ".$OPNAMEMEI;
+
+	$Center_khn_ID = $_SESSION['CENTER_KHN_ID'];
+	$Centerop_khn_ID = $_SESSION['CENTEROP_KHN_ID'];
+
+
+
+
+
+//パッケージ切り分け
+	$PistrKENSAK = "center_khn_id='$Center_khn_ID'";
+	$PistrKENSAK .= " and sts='10'";
+	//echo "PistrLOGIN_ID=".$PistrLOGIN_ID."<br>\n";
+	SQL_CHK_SPS2010_ALLKENSAK($PiobjRDB_Database);
+	if ($intRet == 0){
+	//echo "intRet=".$intRet."<br>\n";
+	       	$CENTERNAME = '';
+	       	$CENTERPKGTAIKIN = '0';
+	       	$CENTERPKGRMT = '0';
+
+	       	$CENTERPKGTAIKINSTAYMD = '00000000';
+	       	$CENTERPKGTAIKINENDYMD = '00000000';
+	       	$CENTERPKGRMTSTAYMD    = '00000000';
+	       	$CENTERPKGRMTENDYMD    = '00000000';
+
+	}else{
+		$ref = mysql_fetch_array($sth);
+	       	$CENTERNAME = $ref['centername'];
+	       	$CENTERPKGTAIKIN = $ref['centerpkgtaikin'];
+	       	$CENTERPKGRMT = $ref['centerpkgrmt'];
+
+
+	       	$CENTERPKGTAIKINSTAYMD = $ref['centerpkgtaikinstaymd'];
+	       	$CENTERPKGTAIKINENDYMD = $ref['centerpkgtaikinendymd'];
+	       	$CENTERPKGRMTSTAYMD    = $ref['centerpkgrmtstaymd'];
+	       	$CENTERPKGRMTENDYMD    = $ref['centerpkgrmtendymd'];
+
+
+	}
+
+	$_SESSION['CENTERNAME'] = $CENTERNAME;
+	$_SESSION['CENTERPKGTAIKIN'] = $CENTERPKGTAIKIN;
+	$_SESSION['CENTERPKGRMT'] = $CENTERPKGRMT;
+
+	$_SESSION['CENTERPKGTAIKINSTAYMD'] = $CENTERPKGTAIKINSTAYMD;
+	$_SESSION['CENTERPKGTAIKINENDYMD'] = $CENTERPKGTAIKINENDYMD;
+	$_SESSION['CENTERPKGRMTSTAYMD'] = $CENTERPKGRMTSTAYMD;
+	$_SESSION['CENTERPKGRMTENDYMD'] = $CENTERPKGRMTENDYMD;
+
+	require(LB_DSPURLPATH."chk_pkg.php");
+//パッケージ切り分け
+
+}
+//echo "Center_khn_ID=".$Center_khn_ID."<br>\n";
+
+
+if ($_SESSION['CENTERLOGINFLG'] == 0){
+//未ログイン
+	//ログインした直後
+	$_SESSION['CENTERLOGINFLG']=1;  //0:未ログイン 1:ログインした 2:ログイン継続
+
+	//ログインカウンタや、ログイン日時を記録する
+	//他、ログイン直後の１回だけの処理をここで行う
+
+
+	//ログインを更新します。
+	
+	$PistrCENTEROP_KHN_ID=$CENTEROP_KHN_ID;
+	$PistrCENTER_KHN_ID=$CENTER_KHN_ID;
+	SQL_UPD_SPS2011_LOGIN($PiobjRDB_Database);
+
+	$Center_khn_ID = $_SESSION['CENTER_KHN_ID'];
+	$Centerop_khn_ID = $_SESSION['CENTEROP_KHN_ID'];
+
+}else if ($_SESSION['CENTERLOGINFLG'] == 1){
+//ログイン済み
+	//ログイン継続中に変更する
+	$_SESSION['CENTERLOGINFLG']=2;  //0:未ログイン 1:ログインした 2:ログイン継続
+
+	//ログイン継続している場合に、継続している部分の処理を行います。
+
+	$Center_khn_ID = $_SESSION['CENTER_KHN_ID'];
+	$Centerop_khn_ID = $_SESSION['CENTEROP_KHN_ID'];
+
+
+
+//パッケージ切り分け
+       	$CENTERNAME       = $_SESSION['CENTERNAME'];
+       	$CENTERPKGTAIKIN  = $_SESSION['CENTERPKGTAIKIN'];
+       	$CENTERPKGRMT     = $_SESSION['CENTERPKGRMT'];
+
+	$CENTERPKGTAIKINSTAYMD = $_SESSION['CENTERPKGTAIKINSTAYMD'];
+	$CENTERPKGTAIKINENDYMD = $_SESSION['CENTERPKGTAIKINENDYMD'];
+	$CENTERPKGRMTSTAYMD    = $_SESSION['CENTERPKGRMTSTAYMD'];
+	$CENTERPKGRMTENDYMD    = $_SESSION['CENTERPKGRMTENDYMD'];
+
+	require(LB_DSPURLPATH."chk_pkg.php");
+//パッケージ切り分け
+
+}
+?>

@@ -1,0 +1,1019 @@
+@charset "Shift_JIS";
+
+/* Container Override
+============================================================ */
+#hpb-footer
+{
+    height : 25px;
+}
+
+#hpb-inner
+{
+    padding : 0px 0px 30px;
+}
+
+/* Navigation
+============================================================ */
+.hpb-layoutset-01 #hpb-nav
+{
+    margin: 10px 0 0;
+}
+.hpb-layoutset-02 #hpb-nav
+{
+    margin: 20px 0 16px;
+}
+#hpb-nav ul
+{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#hpb-nav ul li
+{
+    display: block;
+    background-color: rgba(159,153,11,0.9);
+    -webkit-box-shadow: 1px 1px 3px #333;
+}
+#hpb-nav ul li a
+{
+    display: block;
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-right: 20px;
+    line-height: 28px;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    overflow: hidden;
+}
+#hpb-nav ul li a span
+{
+    display: block;
+    background-image : url(nav_arrow_00_7.png);
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+
+#hpb-nav ul li a span.en
+{
+    display: block;
+}
+#hpb-nav ul li a span.ja
+{
+    display: none;
+}
+
+
+/* Footer Navigation
+============================================================ */
+.hpb-layoutset-02 #hpb-footerNav
+{
+    margin-bottom: 15px;
+    padding: 0 15px;
+}
+.hpb-layoutset-02 #hpb-footerNav ul
+{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.hpb-layoutset-02 #hpb-footerNav ul li
+{
+    display: inline-block;
+    background-color: #c4cba7;
+    width: 50%;
+    text-align: center;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-footerNav ul li a
+{
+    display: block;
+    height: 21px;
+    margin: 0;
+    padding-bottom: 3px;
+    text-indent: -9999px;
+}
+.hpb-layoutset-02 #hpb-footerNav ul li#home a
+{
+    background-image : url(ico_home_00_7.png);
+    background-position: center 3px;
+    background-repeat: no-repeat;
+}
+.hpb-layoutset-02 #hpb-footerNav ul li#pagetop a
+{
+    background-image : url(ico_pagetop_00_7.png);
+    background-position: center 3px;
+    background-repeat: no-repeat;
+}
+.hpb-layoutset-02 #hpb-footerNav ul li#home a span.en
+{
+    display: none;
+}
+.hpb-layoutset-02 #hpb-footerNav ul li#home a span.ja
+{
+}
+
+/* footerExtra1 */
+#hpb-footerExtra1 ul
+{
+    margin: 0;
+    padding: 0 0 10px;
+    list-style: none;
+    text-align: center;
+}
+#hpb-footerExtra1 ul li
+{
+    display: inline-block;
+    margin: 0 8px;
+}
+#hpb-footerExtra1 ul li a
+{
+    color: #666;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+
+/* Main Contents
+============================================================ */
+/* body background */
+body
+{
+    background-image : url(bg_00_7.png);
+}
+#hpb-container
+{
+    background-image : url(bg_dotline_00_7.png);
+    background-position: right top;
+    background-repeat: repeat-y;
+}
+#hpb-inner
+{
+    background-image : url(bg_dotline_00_7.png);
+    background-position: left top;
+    background-repeat: repeat-y;
+    padding-top: 10px;
+}
+
+/* header logo */
+#hpb-headerLogo
+{
+    background-image : url(bg_title_00_7.png);
+    background-position: center top;
+    background-repeat: no-repeat;
+    width: 292px;
+    height: 105px;
+    margin: 10px auto 0px;
+    padding-top: 70px;
+    text-indent: -9999px;
+}
+.hpb-layoutset-02 #hpb-headerLogo
+{
+    background-image : url(bg_header_title_11_7.png);
+    background-position: center top;
+    background-repeat: no-repeat;
+    width: 290px;
+    height: 56px;
+    padding-top: 4px;
+}
+#hpb-headerLogo a
+{
+    display: block;
+    background-image : url(header_title_11_7.png);
+    background-repeat: no-repeat;
+    width: 271px;
+    height: 51px;
+    margin: 0 auto;
+}
+
+/* link style */
+a
+{
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Top Page
+============================================================ */
+.hpb-layoutset-01 #hpb-main #toppage
+{
+    margin: 10px 15px 30px;
+    overflow: hidden;
+}
+.hpb-layoutset-01 #hpb-main #toppage h3, .hpb-layoutset-01 #hpb-main #toppage p.large
+{
+    margin: 0;
+    padding: 10px 0 12px;
+    font-size: 16px;
+    color: #221815;
+    font-weight: bold;
+    line-height: 1.2;
+    overflow: hidden;
+}
+.hpb-layoutset-01 #hpb-main #toppage p
+{
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    word-break: break-all;
+}
+.hpb-layoutset-01 #hpb-main #toppage #toppage-news h3, .hpb-layoutset-01 #hpb-main #toppage #toppage-info h3
+{
+    margin: 35px 0 10px;
+    padding: 0;
+}
+.hpb-layoutset-01 #hpb-main h4
+{
+    margin: 0;
+}
+
+
+/* Second Page 
+============================================================ */
+.hpb-layoutset-02 #hpb-main
+{
+    margin-bottom: 20px;
+    overflow: hidden;
+    color: #000;
+}
+.hpb-layoutset-02 #hpb-main .hpb-section
+{
+    margin: 0 15px 30px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main h3
+{
+    background-color: rgba(196,203,167,0.7);
+    margin: 0 0 10px 0;
+    padding: 12px 5px;
+    font-size: 15px;
+    color: #221815;
+    line-height: 1.0;
+    overflow: hidden;
+}
+#hpb-main h3 span.ja, #hpb-main h3 span.en
+{
+    float: left;
+    display: block;
+}
+#hpb-main h3 span.ja
+{
+    display: none;
+}
+#hpb-main h4
+{
+    margin: 20px 0 0;
+    font-size: 13px;
+}
+#hpb-main h5
+{
+    margin: 10px 0 5px;
+    padding: 0;
+    font-size: 12px;
+}
+.hpb-layoutset-02 #hpb-main p
+{
+    margin: 10px 0;
+    padding: 0;
+}
+.hpb-layoutset-02 #hpb-main p.indent
+{
+    padding-left: 1em;
+    text-indent: -1em;
+}
+#hpb-main dl
+{
+    margin: 10px 0;
+    font-size: 12px;
+}
+#hpb-main dt
+{
+    font-weight: bold;
+}
+#hpb-main dd
+{
+    margin: 0 0 12px;
+}
+#hpb-main ol
+{
+    padding-left: 18px;
+}
+#hpb-main table
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto 10px;
+}
+#hpb-main table th, #hpb-main table td
+{
+    padding: 6px;
+    text-align: left;
+    border-bottom: 1px solid #9e9c1e;
+}
+#hpb-main table th
+{
+    background-color: #c9cfce;
+}
+
+/* ========== topics ========== */
+.hpb-layoutset-02 #hpb-main #toppage .news-comment
+{
+    margin: 0 0 20px;
+    padding: 0 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #toppage .hpb-section .news-comment
+{
+    margin: 0 0 20px;
+    padding: 0 15px 0 0;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #toppage #toppage-info .hpb-section h4
+{
+    margin: 0 0 5px;
+}
+.hpb-layoutset-02 #hpb-main #toppage #toppage-info .hpb-section h4 span.en
+{
+    display: none;
+}
+.hpb-layoutset-02 #hpb-main #toppage #toppage-info p
+{
+    margin: 0;
+}
+.hpb-layoutset-02 #hpb-main #toppage #toppage-info > img
+{
+    display: block;
+    margin: 0 auto 15px;
+}
+.hpb-layoutset-02 #hpb-main #toppage #toppage-info .info-comment
+{
+    margin: 0 0 30px;
+}
+.hpb-layoutset-02 #hpb-main #toppage .news-photo
+{
+    float: left;
+    margin: 0 15px 0 0;
+}
+.hpb-layoutset-02 #hpb-main #toppage .news-photo img
+{
+    border: 1px solid #292929;
+}
+.hpb-layoutset-02 #hpb-main #toppage .news-comment span.date
+{
+    display: inline-block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+#hpb-main #toppage #toppage-special ul
+{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#hpb-main #toppage #toppage-special li
+{
+    padding: 0 0 3px 12px;
+    background-image : url(ico_asterisk_00_7.png);
+    background-position: 0px 5px;
+    background-repeat: no-repeat;
+}
+
+#hpb-main #toppage .item
+{
+    padding: 0 0 25px;
+}
+#hpb-main #toppage .item:last-child
+{
+    padding: 0;
+}
+#hpb-main #toppage .item img
+{
+    display: block;
+    margin: 0 auto 5px;
+}
+#hpb-main #toppage .item h4
+{
+    margin: 0;
+}
+#hpb-main #toppage .item h5
+{
+    margin: 0 0 10px;
+    padding: 0;
+    font-size: 12px;
+}
+#hpb-main #toppage .item p
+{
+    margin: 0 0 1em;
+    padding: 0;
+}
+#hpb-main #topics #toppage-news .hpb-section
+{
+    margin: 0;
+}
+#hpb-main #topics #toppage-news h3
+{
+    margin: 0 15px 15px 15px;
+}
+#hpb-main #topics #toppage-news ul
+{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#hpb-main #topics #toppage-news li
+{
+    margin: 0 15px 25px;
+}
+#hpb-main #topics #toppage-news li h4
+{
+    margin-left: 0px;
+}
+#hpb-main #toppage #toppage-news .hpb-section h3, #hpb-main #toppage #toppage-info .hpb-section h3
+{
+    background-color: rgba(196,203,167,0.7);
+    margin: 35px 0 10px;
+    padding: 12px 5px;
+    font-size: 18px;
+    color: #221815;
+    line-height: 1.0;
+    overflow: hidden;
+}
+
+/* ========== detail ========== */
+.hpb-layoutset-02 #hpb-main #detail p.button
+{
+    margin: 0 0 40px;
+}
+.hpb-layoutset-02 #hpb-main #detail dl
+{
+    margin: 10px 0;
+}
+.hpb-layoutset-02 #hpb-main #detail dt
+{
+    min-width: 4.5em;
+}
+.hpb-layoutset-02 #hpb-main #detail #detail-imgbox
+{
+    padding: 10px 0 20px;
+}
+.hpb-layoutset-02 #hpb-main #detail #detail-imgbox img
+{
+    display: inline-block;
+    margin: 0 10px 10px 0;
+}
+
+/* ========== concept ========== */
+/* ========== guide ========== */
+.hpb-layoutset-02 #hpb-main #concept .hpb-section img, .hpb-layoutset-02 #hpb-main #guide .hpb-section img
+{
+    display: block;
+    margin: 0 auto 6px;
+}
+
+/* ========== service ========== */
+.hpb-layoutset-02 #hpb-main #service .hpb-section h4
+{
+    margin: 10px 0 0;
+}
+.hpb-layoutset-02 #hpb-main #service .hpb-section p
+{
+    margin: 0 0 20px 0;
+}
+
+/* ========== information(news) ========== */
+.hpb-layoutset-02 #hpb-main #news .hpb-section img
+{
+    display: block;
+    margin: 0 auto 6px;
+}
+.hpb-layoutset-02 #hpb-main #news .hpb-section p
+{
+    margin-bottom: 20px;
+}
+.hpb-layoutset-02 #hpb-main #news .hpb-section p.large
+{
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+.hpb-layoutset-02 #hpb-main #news > p.large
+{
+    margin: 10px 15px 20px;
+}
+
+/* ========== company ========== */
+.hpb-layoutset-02 #hpb-main #company
+{
+    margin: 0 0 10px;
+    padding: 10px 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #company .hpb-section
+{
+    margin: 0 0 30px;
+    padding: 30px 0 0;
+}
+.hpb-layoutset-02 #hpb-main #company dt
+{
+    min-width: 6em;
+}
+
+/* ========== item ========== */
+.hpb-layoutset-02 #hpb-main #item .hpb-section .hpb-section
+{
+    margin: 0 0 10px;
+}
+.hpb-layoutset-02 #hpb-main #item .hpb-section .itemlist .item
+{
+    margin: 0 0 30px;
+}
+.hpb-layoutset-02 #hpb-main #item .hpb-section .itemlist .item .itemdata h4
+{
+    margin: 10px 0 5px;
+}
+.hpb-layoutset-02 #hpb-main #item .hpb-section .itemlist .item .itemdata h5
+{
+    margin: 0;
+}
+.hpb-layoutset-02 #hpb-main #item ul
+{
+    padding: 0 0 0 5px;
+    list-style: none;
+}
+.hpb-layoutset-02 #hpb-main #item li
+{
+}
+
+/* ========== recruit ========== */
+.hpb-layoutset-02 #hpb-main #recruit
+{
+    margin: 0 0 10px;
+    padding: 10px 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #recruit p.large
+{
+    margin: 0 0 20px;
+}
+.hpb-layoutset-02 #hpb-main #recruit dt
+{
+    min-width: 6em;
+}
+
+/* ========== estate ========== */
+.hpb-layoutset-02 #hpb-main #estate
+{
+    margin: 0 0 10px;
+    padding: 10px 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #estate .hpb-section
+{
+    padding-bottom: 10px;
+}
+.hpb-layoutset-02 #hpb-main #estate .hpb-section .data
+{
+    padding-bottom: 30px;
+}
+.hpb-layoutset-02 #hpb-main #estate .hpb-section .data img
+{
+    display: block;
+    margin: 0 auto 10px;
+}
+.hpb-layoutset-02 #hpb-main #estate .hpb-section .data h4
+{
+    margin: 10px 0;
+    font-size: 15px;
+}
+.hpb-layoutset-02 #hpb-main #estate .hpb-section .data span.price
+{
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ========== Plan ========== */
+.hpb-layoutset-02 #hpb-main #plan
+{
+    margin: 0 0 10px;
+    padding: 0 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #plan .hpb-section
+{
+    margin: 0 0 30px;
+}
+.hpb-layoutset-02 #hpb-main #plan p.large
+{
+    font-size: 13px;
+}
+.hpb-layoutset-02 #hpb-main #plan dl
+{
+    padding: 0 0 20px;
+}
+.hpb-layoutset-02 #hpb-main #plan dt
+{
+    min-width: 7em;
+}
+.hpb-layoutset-02 #hpb-main #plan dd
+{
+    margin: 0 0 5px;
+}
+.hpb-layoutset-02 #hpb-main #plan .hpb-section img
+{
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* ========== menu ========== */
+/* ========== dish ========== */
+.hpb-layoutset-02 #hpb-main #dish
+{
+    margin: 0 0 10px;
+    padding: 0 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #dish .hpb-section
+{
+    margin: 30px 0 0;
+    padding: 0;
+}
+.hpb-layoutset-02 #hpb-main #dish img
+{
+    display: block;
+    margin: 0 auto 10px;
+}
+.hpb-layoutset-02 #hpb-main #menu .hpb-section img
+{
+    display: block;
+    margin: 0 auto 6px;
+}
+.hpb-layoutset-02 #hpb-main #menu dl, .hpb-layoutset-02 #hpb-main #dish dl
+{
+    width: 100%;
+    margin: 1em 0 0;
+    padding: 0;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #menu dt, .hpb-layoutset-02 #hpb-main #dish dt
+{
+    float: left;
+    padding: 4px 0 6px;
+    font-size: 14px;
+    clear: both;
+}
+.hpb-layoutset-02 #hpb-main #menu dd, .hpb-layoutset-02 #hpb-main #dish dd
+{
+    border-bottom: 1px solid #9c9e1e;
+    margin-bottom: 10px;
+    padding: 4px 0 6px;
+    color: #51712b;
+    font-size: 13px;
+    text-align: right;
+}
+.hpb-layoutset-02 #hpb-main #dish .hpb-section p
+{
+    margin: 0;
+    padding: 0;
+}
+
+.hpb-layoutset-02 #hpb-main #menu .item
+{
+    margin: 0 0 10px;
+    padding: 10px 0;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #menu > p
+{
+    margin: 10px 15px;
+}
+
+
+/* ========== entrance ========== */
+/* ========== order ========== */
+/* ========== shop ========== */
+/* ========== campaign ========== */
+/* ========== schedule ========== */
+/* ========== report ========== */
+.hpb-layoutset-02 #hpb-main #entrance, .hpb-layoutset-02 #hpb-main #report, .hpb-layoutset-02 #hpb-main #schedule, .hpb-layoutset-02 #hpb-main #campaign, .hpb-layoutset-02 #hpb-main #order, .hpb-layoutset-02 #hpb-main #shop
+{
+    margin: 0 0 10px;
+    padding: 0 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #entrance .hpb-section, .hpb-layoutset-02 #hpb-main #report .hpb-section, .hpb-layoutset-02 #hpb-main #schedule .hpb-section, .hpb-layoutset-02 #hpb-main #campaign .hpb-section, .hpb-layoutset-02 #hpb-main #order .hpb-section, .hpb-layoutset-02 #hpb-main #shop .hpb-section
+{
+    margin: 0 0 30px 0;
+    padding: 0;
+}
+.hpb-layoutset-02 #hpb-main #entrance .hpb-section:last-child, .hpb-layoutset-02 #hpb-main #report .hpb-section:last-child, .hpb-layoutset-02 #hpb-main #schedule .hpb-section:last-child, .hpb-layoutset-02 #hpb-main #order .hpb-section:last-child, .hpb-layoutset-02 #hpb-main #shop .hpb-section:last-child
+{
+    margin: 0;
+}
+.hpb-layoutset-02 #hpb-main #shop p.indent
+{
+    padding-left: 0;
+    text-indent: 0;
+}
+.hpb-layoutset-02 #hpb-main #shop dl
+{
+    margin: 0 15px;
+}
+.hpb-layoutset-02 #hpb-main #shop dt
+{
+    float: left;
+    clear: left;
+    width: 8.5em;
+    margin-right: 10px;
+    font-weight: bold;
+}
+.hpb-layoutset-02 #hpb-main #shop dd
+{
+    margin: 0 0 5px;
+    overflow: hidden;
+}
+
+.hpb-layoutset-02 #hpb-main #campaign .image
+{
+    padding: 0 0 15px;
+}
+.hpb-layoutset-02 #hpb-main #campaign p.icon
+{
+    padding: 10px 0;
+}
+.hpb-layoutset-02 #hpb-main #campaign p.icon img
+{
+    padding: 0 10px 0 0;
+}
+.hpb-layoutset-02 #hpb-main #campaign img
+{
+    display: inline-block;
+    padding: 0 0 10px;
+}
+.hpb-layoutset-02 #hpb-main #campaign .item img
+{
+    display: block;
+    padding: 0 0 10px;
+}
+.hpb-layoutset-02 #hpb-main #campaign h4
+{
+    margin: 0 0 10px;
+}
+.hpb-layoutset-02 #hpb-main #campaign p.price
+{
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hpb-layoutset-02 #hpb-main #entrance img
+{
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* ========== profile ========== */
+.hpb-layoutset-02 #hpb-main #profile
+{
+    margin: 0 0 10px;
+    padding: 0 15px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #profile #profile-news, .hpb-layoutset-02 #hpb-main #profile #profile-info
+{
+    margin: 30px 0 0;
+}
+.hpb-layoutset-02 #hpb-main #profile p.large
+{
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+/* ========== info ========== */
+.hpb-layoutset-02 #hpb-main #info
+{
+    margin: 0 0 10px;
+    padding: 10px 0;
+}
+.hpb-layoutset-02 #hpb-main #info table
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto 10px;
+}
+.hpb-layoutset-02 #hpb-main #info table th, .hpb-layoutset-02 #hpb-main #info table td
+{
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+}
+.hpb-layoutset-02 #hpb-main #info table th:nth-child(odd)
+{
+    background-color: #eee;
+}
+.hpb-layoutset-02 #hpb-main #info table th:nth-child(even)
+{
+    background-color: #ddd;
+}
+.hpb-layoutset-02 #hpb-main #info table td:nth-child(odd)
+{
+    background-color: #f3f3f3;
+}
+.hpb-layoutset-02 #hpb-main #info table td:nth-child(even)
+{
+    background-color: #eee;
+}
+.hpb-layoutset-02 #hpb-main #info table tr td:first-child
+{
+    background-color: #eee;
+}
+.hpb-layoutset-02 #hpb-main #info table tr th:first-child
+{
+    background-color: #ddd;
+    text-align: left;
+}
+
+/* ========== policy ========== */
+/* ========== facilities ========== */
+.hpb-layoutset-02 #hpb-main #policy, .hpb-layoutset-02 #hpb-main #facilities
+{
+    margin: 0 15px 20px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #policy .hpb-section, .hpb-layoutset-02 #hpb-main #facilities .hpb-section
+{
+    margin: 0 0 30px;
+}
+.hpb-layoutset-02 #hpb-main #policy .hpb-section img, .hpb-layoutset-02 #hpb-main #facilities .hpb-section img
+{
+    display: block;
+    margin: 0 auto;
+}
+.hpb-layoutset-02 #hpb-main #policy .hpb-section p.indent
+{
+    padding-left: 0;
+    text-indent: 0;
+}
+
+/* ========== access ========== */
+.hpb-layoutset-02 #hpb-main #access
+{
+    margin: 0 0 10px;
+    padding: 10px 15px;
+}
+.hpb-layoutset-02 #hpb-main #access .hpb-section
+{
+    margin: 0 0 10px;
+    padding: 0;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #access > p
+{
+    margin: 0 0 30px;
+}
+.hpb-layoutset-02 #hpb-main #access .hpb-section h4
+{
+    margin-top: 10px;
+}
+.hpb-layoutset-02 #hpb-main #access p
+{
+    margin-top: 6px;
+}
+.hpb-layoutset-02 #hpb-main #access .hpb-section p
+{
+    margin: 0 0 10px;
+}
+.hpb-layoutset-02 #hpb-main #access > img
+{
+    display: block;
+    margin: 0 auto 6px;
+}
+.hpb-layoutset-02 #hpb-main #access .hpb-section img
+{
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* ========== reservation ========== */
+/* ========== contact(us) ========== */
+/* ========== information ========== */
+.hpb-layoutset-02 #hpb-main #reserve p.large, .hpb-layoutset-02 #hpb-main #information p.large, .hpb-layoutset-02 #hpb-main #contactus p.large, .hpb-layoutset-02 #hpb-main #contact p.large
+{
+    margin: 0 0 20px;
+    padding: 10px 15px 10px;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #contact h3
+{
+    margin: 0 0 10px 0;
+}
+.hpb-layoutset-02 #hpb-main #information h4, .hpb-layoutset-02 #hpb-main #contact h4, .hpb-layoutset-02 #hpb-main #contactus h4
+{
+    margin: 15px 0 5px;
+}
+
+.hpb-layoutset-02 #hpb-main #contact .section
+{
+    padding: 0;
+}
+.hpb-layoutset-02 #hpb-main #contact dl
+{
+    margin: 0;
+    overflow: hidden;
+}
+.hpb-layoutset-02 #hpb-main #contact dt
+{
+    float: left;
+    min-width: 2.5em;
+}
+.hpb-layoutset-02 #hpb-main #contact dd
+{
+    padding-bottom: 5px;
+}
+.hpb-layoutset-02 #hpb-main .section input, .hpb-layoutset-02 #hpb-main .section textarea
+{
+    display: inline-block;
+    background-color: #c9cfce;
+    border: none;
+    width: 100%;
+    margin: 0 0 0 -10px;
+    padding: 10px;
+    color: #000;
+    font-size: 15px;
+}
+.hpb-layoutset-02 #hpb-main .section input
+{
+    height: 30px;
+}
+.hpb-layoutset-02 #hpb-main .section input:focus, .hpb-layoutset-02 #hpb-main .section textarea:focus
+{
+    background-color: #d9dfde;
+    border: none;
+}
+.hpb-layoutset-02 #hpb-main #reserve .section div, .hpb-layoutset-02 #hpb-main #information .section div, .hpb-layoutset-02 #hpb-main #contact .section div, .hpb-layoutset-02 #hpb-main #contactus .section div
+{
+    padding: 0 10px;
+}
+.hpb-layoutset-02 #hpb-main #contact form .section div p, .hpb-layoutset-02 #hpb-main #contact form .section p:last-child, .hpb-layoutset-02 #hpb-main #contactus form .section div p
+{
+    padding: 20px 0;
+    text-align: center;
+}
+.hpb-layoutset-02 #hpb-main .section input.s
+{
+    display: inline-block;
+    width: 30px;
+    height: 20px;
+    margin: 5px;
+}
+.hpb-layoutset-02 #hpb-main .section input.s:first-child
+{
+    margin: 5px 5px 5px -10px;
+}
+.hpb-layoutset-02 #hpb-main .submit
+{
+    margin: 40px 0 0;
+    text-align: center;
+}
+
+/* ========== privacy ========== */
+.hpb-layoutset-02 #hpb-main #privacy p.large
+{
+    margin: 10px 15px 20px;
+}
+.hpb-layoutset-02 #hpb-main #privacy .hpb-section
+{
+    margin: 0 0 10px;
+    padding: 10px 15px;
+}
+.hpb-layoutset-02 #hpb-main #privacy .hpb-section:last-child
+{
+    border-bottom: none;
+}
+.hpb-layoutset-02 #hpb-main #privacy h3
+{
+    margin: 0 0 10px 0;
+}
+.hpb-layoutset-02 #hpb-main #privacy .hpb-section ul
+{
+    padding-left: 0;
+    list-style: none;
+}
+.hpb-layoutset-02 #hpb-main #privacy .hpb-section li
+{
+    padding-left: 12px;
+    background-image : url(ico_asterisk_00_7.png);
+    background-position: 0px 4px;
+    background-repeat: no-repeat;
+}
+
+/* ========== law ========== */
+.hpb-layoutset-02 #hpb-main #law
+{
+    margin: 10px 15px 30px;
+}
+
+/* ========== blankpage ========== */
+.hpb-layoutset-02 #hpb-main .hpb-parts-smt-cbox-01.hpb-parts-cbox-style
+{
+    padding: 10px 15px;
+}
